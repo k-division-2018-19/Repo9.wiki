@@ -20,3 +20,23 @@ Though small, slow and simple, robotic bricklayers designed by researchers at Ha
 
 https://youtu.be/3LfzCV15mzM
 
+**Existing solutions**
+
+*Hardian-X*
+
+Growing global population and technological advancement amid a shortage of bricklayers led to the development of FBR's revolutionary bricklaying robot, Hadrian X.
+Like it's namesake, Hadrian X represents an astounding feat of engineering and a turning point in global construction capabilities and practices.
+
+Hadrian X Base
+
+Hadrian X is a unique construction robot mounted into a classic cab over engine truck to easily transport it to and from a location for on-site building.
+The robot component could also be mounted onto other bases such as tracks, barges, boats and cranes to bring this unique capability to a range of environment.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9be2EhHEpZopwoI810PrtFmEViqTe10MzDCHPOkXwF9h-iKoo.jpg)
+
+www.globalconstructionreview.com/.../hadrian-bricklaying-robot-builds-complete-ho...
+
+https://www.youtube.com/watch?v=264r1Bowy-g
+
+*SAM 100*
+
