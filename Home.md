@@ -32,11 +32,15 @@ Hadrian X Base
 Hadrian X is a unique construction robot mounted into a classic cab over engine truck to easily transport it to and from a location for on-site building.
 The robot component could also be mounted onto other bases such as tracks, barges, boats and cranes to bring this unique capability to a range of environment.
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9be2EhHEpZopwoI810PrtFmEViqTe10MzDCHPOkXwF9h-iKoo.jpg)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA0w1YNY65qyD-ClkzyGnVnK_RKIfZyvAkJkRwD9--lThWXAwS)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6SKNTKekiHFuE4mWQqbAUHd6fx7XoBS6HTUYOXRBS9Nnf5Ypl)
 
 www.globalconstructionreview.com/.../hadrian-bricklaying-robot-builds-complete-ho...
 
 https://www.youtube.com/watch?v=264r1Bowy-g
 
 *SAM 100*
+SAM, short for Semi-Automated Mason, is a brick laying robot designed and engineered by Construction Robotics. SAM100 is the first commercially available bricklaying robot for onsite masonry construction.
+
+Created by New York-based company Construction Robotics, SAM is ready and willing to lay 3,000 bricks per day, using its combination of a conveyor belt, robotic arm, and concrete pump. By comparison, a human builder will average around 500 bricks per day.
 
