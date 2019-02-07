@@ -56,5 +56,7 @@ The Builder Robot is a complete mobile robotics platform and includes an arm wit
 The main parts of the builder robot are the sensory systems, locomotor systems, arm with gripper and the on-board computer running the Ikaros system 
 ![](https://cdn.instructables.com/FEP/9U5J/IJVS0J34/FEP9U5JIJVS0J34.LARGE.jpg?auto=webp&width=694)
 
+Compon
+
 
 
