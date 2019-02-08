@@ -37,15 +37,15 @@ Observation from lit.survey|Requirements
 
 2.It should be portable.
 
-3.It should be reliable.
+3.Machine should be compact.
 
-4.Cost effective.
+4.Machine should be stable.
 
 *Pair wise comparison chart(PCC)
 
 
                                      
-Objectives     |Definite manner|Portable|Reliable|Cost effective
+Objectives     |Definite manner|Portable|Compact |Stable
 -|-|-|-|-   
 Definite manner|--             |1       |1       |0
 Portable       |1              |--      |0       |0
