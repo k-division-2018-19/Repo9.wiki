@@ -29,4 +29,17 @@ Objectives
 
 2.It should be portable.
 
-3.ita should be reliable.
+3.It should be reliable.
+
+4.Cost effective.
+
+*Pair wise comparison chart(PCC)*
+-|-|-|-|-
+
+Objectives     |Definite manner|Portable|Reliable|Cost effective
+Definite manner|--             |1       |1       |0
+Portable       |1              |--      |0       |0
+Reliable       |0              |0       |--      |0
+Cost effective |0              |1       |0       |--
+ 
+
