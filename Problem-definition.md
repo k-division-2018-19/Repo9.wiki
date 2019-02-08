@@ -35,11 +35,25 @@ Objectives
 
 *Pair wise comparison chart(PCC)
 
--              |-              |-       |-       |-                                        
+
+                                     
 Objectives     |Definite manner|Portable|Reliable|Cost effective
+-|-|-|-|-   
 Definite manner|--             |1       |1       |0
 Portable       |1              |--      |0       |0
-Reliable       |0              |0       |--      |0
-Cost effective |0              |1       |0       |--
+Compact        |0              |0       |--      |1
+Stable         |0              |1       |0       |--
  
+*Ranking the objectives*
+
+1.Definite manner
+
+2.Portable
+
+3.Compact
+
+4.Stable
+
+*Problem Definition 1.1*
+Design a castle building robot which builds legoblocks,papers or cups in a definite manner such that the machine is portable,compact and stable.
 
