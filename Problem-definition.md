@@ -1,0 +1,22 @@
+# Need statement
+A student team is wiilling to build a sbuilding robot for an upcoming project competition for an upcoming project competition.The bulding blocks could be paper,lego blocks or cups.
+
+
+Objectives 
+1.How will the castle building robot helpful?
+
+2.What others features to be installed?
+
+3.How many blocks should be placed within 1 minute?
+
+4.What can be the size of the object that could be placed?
+
+5.What should be the mode of opeartion of the machine?
+
+6.What should be the weight of the machine?
+
+7.What should be the size of the machine?
+
+8.Where you want to use the machine?
+
+9.What kind of objects should be used to build the castle?
