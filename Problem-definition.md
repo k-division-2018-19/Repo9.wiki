@@ -22,6 +22,14 @@ Objectives
 
 9.What kind of objects should be used to build the castle?
 
+Observation from lit.survey|Requirements
+-|-
+1.The machine must be easy to use and cost effective                             |Cost of the machine should be low
+2.Weight and size of the machine should be less such that the machine is portable|Portability must be good
+3.The machine should be user friendly                                            |Automated machine is required
+4.Machine should be fast working                                                 |Machine work should be faster than human work
+
+
 
 *Objectives*
 
