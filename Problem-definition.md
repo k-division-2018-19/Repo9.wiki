@@ -33,9 +33,9 @@ Objectives
 
 4.Cost effective.
 
-*Pair wise comparison chart(PCC)*
--|-|-|-|-
+*Pair wise comparison chart(PCC)
 
+-              |-              |-       |-       |-                                        
 Objectives     |Definite manner|Portable|Reliable|Cost effective
 Definite manner|--             |1       |1       |0
 Portable       |1              |--      |0       |0
