@@ -56,7 +56,31 @@ The Builder Robot is a complete mobile robotics platform and includes an arm wit
 The main parts of the builder robot are the sensory systems, locomotor systems, arm with gripper and the on-board computer running the Ikaros system 
 ![](https://cdn.instructables.com/FEP/9U5J/IJVS0J34/FEP9U5JIJVS0J34.LARGE.jpg?auto=webp&width=694)
 
-Compon
+instructables.com
+
+**Components and subcomponents**
+
+Circuit Board(Electronic)	The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer.	
+
+https://www.instructables.com/id/Arduino-Bluetooth-Controlled-Tank/
+
+The Controller:
+The digital computer (both the hardware and the software) acts as a controller to the robot. The controller functions in a manner analogous to the human brain. With the help of this controller, the robot is able to carry out the assigned tasks. The controller directs and controls the movement of the Manipulator and the Endeffector. In other words, the controller controls the robot.
+
+The Sensors:
+
+Without the data supplied by the sense organs, the brain would be incapable of intelligence. In other words the controller (the computer) of the robot cannot do any meaningful task, if the robot is not with a component analogous to the sense organs of the human body. Thus, the fifth and the most important component of the robot is the set of sensors. Sensors are nothing but measuring instruments which measures quantities such as position, velocity, force, torque, proximity, temperature, etc.
+
+Actuators: Motors that will move your robot
+Wheels, chains, legs, arms or any other kind of component that translates motor’s rotation to motion
+
+A chassis: basically a plastic, wood or metalic structure in which you will attach the other components of your robot
+Sensors: to detect walls, obstacles, or people so that your robot can “see” the world around himself (e.g: infrared sensors, ultrasonic sensors, cameras, laser range finders…)
+
+
+A Brain: basically a computer, or a microcontroller board (such as arduino, raspberry…) that can get information from the sensors, take a decision then power up the actuator
+
+
 
 
 
