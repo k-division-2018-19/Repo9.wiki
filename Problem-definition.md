@@ -21,3 +21,12 @@ Objectives
 8.Where you want to use the machine?
 
 9.What kind of objects should be used to build the castle?
+
+
+*Objectives*
+
+1.Build the castle in a definite manner.
+
+2.It should be portable.
+
+3.ita should be reliable.
