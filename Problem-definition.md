@@ -65,9 +65,11 @@ Design a castle building robot which builds legoblocks,papers or cups in a defin
 
 3.Cost of the machine
 
+4.the machine should place 2-3 blocks in 1 minute.
+
 *Problem definition 1.2*
 
-Design a castle building robot which builds legoblocks,papers or cups in a definite manner such that the machine is portable,compact and stable.Weight of the machine should not exceed 3 kg and size of the machine should be 100 cm and 50 cm in size and cost of the machine should not exceed Rs.5000.
+Design a castle building robot which builds legoblocks,papers or cups in a definite manner such that the machine is portable,compact and stable.Weight of the machine should not exceed 3 kg and size of the machine should be 100 cm and 50 cm in size and cost of the machine should not exceed Rs.5000 and the machine should place 2-3 blocks in 1 minute.
 
 *Functions*
 
@@ -77,7 +79,8 @@ Design a castle building robot which builds legoblocks,papers or cups in a defin
 
 *Problem definition 1.3*
 
-Design a castle building robot which builds legoblocks,papers or cups in a definite manner such that the machine is portable,compact and stable.Weight of the machine should not exceed 3 kg and size of the machine should be 100 cm and 50 cm in size and cost of the machine should not exceed Rs.5000.The mode of operation of the machine should be automatic in such a way that the machine should place blocks one after the other.
+Design a castle building robot which builds legoblocks,papers or cups in a definite manner such that the machine is portable,compact and stable.Weight of the machine should not exceed 3 kg and size of the machine should be 100 cm and 50 cm in size and cost of the machine should not exceed Rs.5000 and the machine should place 2-3 blocks in 1 minute.
+The mode of operation of the machine should be automatic in such a way that the machine should place blocks one after the other.
 
 
  
