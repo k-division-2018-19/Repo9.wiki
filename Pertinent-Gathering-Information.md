@@ -86,14 +86,14 @@ Ardunio: The Arduino Uno board is a microcontroller based on the ATmega328. It h
 
 **Cost estimetion**
 -|-|-|-
-1.    |      Dc motor     |20 |
-2.    |      Servomotor   |115|
-3.    |      Arduino Board|750|
-4.    |      LED          |19 |
-5.    |      Breadboard   |40 |
-6.    |      Resistors    |20 |
-7.    |      IR sensors   |20 |
-Total |       ------      |984|
+1.    |      Dc motor     |20 
+2.    |      Servomotor   |115
+3.    |      Arduino Board|750
+4.    |      LED          |19 
+5.    |      Breadboard   |40 
+6.    |      Resistors    |20 
+7.    |      IR sensors   |20 
+Total |       ------      |984
 
 *Developers*
 
