@@ -80,6 +80,11 @@ Sensors: to detect walls, obstacles, or people so that your robot can “see” 
 
 A Brain: basically a computer, or a microcontroller board (such as arduino, raspberry…) that can get information from the sensors, take a decision then power up the actuator
 
+DC motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".
+
+Ardunio: The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack, and a reset button. This contains all the required support needed for a microcontroller.
+
+
 
 
 
