@@ -11,5 +11,13 @@ Design a castle building robot which builds legoblocks,papers or cups in a defin
 
 ## Glass box representation
 
-![](https://user-images.githubusercontent.com/47050009/52967123-1419e900-33cf-11e9-989c-fe988de4dc9c.png)
+![](https://user-images.githubusercontent.com/47050009/52967480-38c29080-33d0-11e9-8a82-cfad5ad8fa4c.png)
+
+## Morphological Chart
+Function|Mean 1|Mean 2|Mean3|Mean 4
+-|-|-|-|-
+Analyze the block |IR sensors|Proximity sensors|Photoelectric sensors|Ultrasonic sensors
+Grasp the block|Robotic arm|Suction mechanism|Shifter mechanism|Joystick mechanism
+Place the block|Programmed mechanism|Lever mechanism|Lifting Mechanism
+Indication of task completed|Beep sound|Analog display|LED display
 
