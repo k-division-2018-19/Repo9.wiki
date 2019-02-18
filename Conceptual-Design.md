@@ -11,8 +11,7 @@ Design a castle building robot which builds legoblocks,papers or cups in a defin
 
 ## Glass box representation
 
-![](https://user-images.githubusercontent.com/47050009/52967480-38c29080-33d0-11e9-8a82-cfad5ad8fa4c.png)
-
+![](https://user-images.githubusercontent.com/47050009/52968102-40833480-33d2-11e9-98eb-90408755393e.png)
 ## Morphological Chart
 Function|Mean 1|Mean 2|Mean3|Mean 4
 -|-|-|-|-
