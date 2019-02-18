@@ -8,3 +8,8 @@ Design a castle building robot which builds legoblocks,papers or cups in a defin
 ## Functional Tree
 
 ![](https://user-images.githubusercontent.com/47050009/52967108-09f7ea80-33cf-11e9-82ce-6456b142a34f.png)
+
+## Glass box representation
+
+![](https://user-images.githubusercontent.com/47050009/52967123-1419e900-33cf-11e9-989c-fe988de4dc9c.png)
+
