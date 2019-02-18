@@ -6,3 +6,5 @@ Design a castle building robot which builds legoblocks,papers or cups in a defin
 ![](https://user-images.githubusercontent.com/47050009/52966856-5db60400-33ce-11e9-9323-37b5a5b6e5d9.png)
 
 ## Functional Tree
+
+![](https://user-images.githubusercontent.com/47050009/52967108-09f7ea80-33cf-11e9-82ce-6456b142a34f.png)
