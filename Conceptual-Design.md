@@ -4,6 +4,15 @@ Design a castle building robot which builds legoblocks,papers or cups in a defin
 ## Black Box Representation
 
 ![](https://user-images.githubusercontent.com/47050009/52966856-5db60400-33ce-11e9-9323-37b5a5b6e5d9.png)
+Functions
+
+1.Mode of operation of the machine should be automatic.
+
+2.It should place the block one after the other.
+
+3.Detect the type of object used to build a castle
+
+4.Must signal after completion of the task of building castle.
 
 ## Functional Tree
 
