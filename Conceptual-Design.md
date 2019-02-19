@@ -26,6 +26,8 @@ Controlling mode|Bluetooth(app)|IR sensor|Remote controller|Joystick
 Grasp the block|Robotic arm|Suction mechanism|Shifter mechanism|Lifting mechanism
 Movement|Conveyor belt|Hexa walking system|wheels
 Power Source|Battery|Electricity
+
+
 Concepts
 
 
