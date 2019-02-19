@@ -25,8 +25,7 @@ Function|Mean 1|Mean 2|Mean3|Mean 4
 Controlling mode|Bluetooth(app)|IR sensor|Remote controller|Joystick
 Grasp the block|Robotic arm|Suction mechanism|Shifter mechanism|Lifting mechanism
 Movement|Conveyor belt|Hexa walking system|wheels
-Indication of task completed|Beep sound||LED display
-
+Power Source|Battery||Electricity
 Concepts
 
 
