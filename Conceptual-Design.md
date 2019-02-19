@@ -19,6 +19,8 @@ Functions
 
 ## Glass box representation
 
+![](https://user-images.githubusercontent.com/47050009/53026594-383a0080-3489-11e9-86b3-da9ebe0053a0.png)
+
 ## Morphological Chart
 Function|Mean 1|Mean 2|Mean3|Mean 4
 -|-|-|-|-
