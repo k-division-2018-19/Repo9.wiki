@@ -63,7 +63,7 @@ Stable         |0              |1       |0        |--
 4.Design
 
 *Problem Definition 1.1*
-Design a castle building robot which builds legoblocks,papers or cups in a uniform manner such that the machine is portable and stable.
+Design a castle building robot which builds legoblocks in a uniform manner such that the machine is portable and stable.
 
 *Identify constraints*
 
@@ -79,7 +79,7 @@ Design a castle building robot which builds legoblocks,papers or cups in a unifo
 
 *Problem definition 1.2*
 
-Design a castle building robot which builds legoblocks,papers or cups in a definite manner such that the machine is portable,compact and stable.Weight of the machine should not exceed 3 kg and size of the machine should be 10cm*10cm*30cm in dimension and cost of the machine should not exceed Rs.4000 and the machine should place 2-3 blocks in 1 minute and the size of the block used for building castle should be maintained in 2cm*2cm*2cm dimension.
+Design a castle building robot which builds legoblocksin a definite manner such that the machine is portable,compact and stable.Weight of the machine should not exceed 3 kg and size of the machine should be 10cm*10cm*30cm in dimension and cost of the machine should not exceed Rs.4000 and the machine should place 2-3 blocks in 1 minute and the size of the block used for building castle should be maintained in 2cm*2cm*2cm dimension.
 
 *Functions*
 
