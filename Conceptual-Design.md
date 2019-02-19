@@ -1,18 +1,16 @@
 # Problem definition
-Design a castle building robot which builds legoblocks,papers or cups in a definite manner such that the machine is portable,compact and stable.Weight of the machine should not exceed 3 kg and size of the machine should be 10cmX10cmX30cm in dimension and cost of the machine should not exceed Rs.4000 and the machine should place 2-3 blocks in 1 minute and the size of the block used for building castle should be maintained in 2cmX2cmX2cm dimension.The mode of operation of the machine should be automatic and the machine should detect the type of object in such a way that the machine should place blocks one after the other and it should make a signal after the completion of its task.
+Design a castle building robot which builds legoblocks in a definite manner such that the machine is portable,compact and stable.Weight of the machine should not exceed 3 kg and size of the machine should be 10cmX10cmX30cm in dimension and cost of the machine should not exceed Rs.4000 and the machine should place 2-3 blocks in 1 minute and the size of the block used for building castle should be maintained in 2cmX2cmX2cm dimension.The mode of operation of the machine should be semi-automatic and the machine should place the objects one above the other.
 
 ## Black Box Representation
 
 ![](https://user-images.githubusercontent.com/47050009/52966856-5db60400-33ce-11e9-9323-37b5a5b6e5d9.png)
 Functions
 
-1.Mode of operation of the machine should be automatic.
+1.Mode of operation of the machine should be semi-automatic.
 
-2.It should place the block one after the other.
+2.Controlling of the robot should be done manually.
 
-3.Detect the type of object used to build a castle
-
-4.Must signal after completion of the task of building castle.
+3.It should place the block one after the other
 
 ## Functional Tree
 
