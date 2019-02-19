@@ -14,11 +14,9 @@ Functions
 
 ## Functional Tree
 
-![](https://user-images.githubusercontent.com/47050009/52967108-09f7ea80-33cf-11e9-82ce-6456b142a34f.png)
 
 ## Glass box representation
 
-![](https://user-images.githubusercontent.com/47050009/52968102-40833480-33d2-11e9-98eb-90408755393e.png)
 ## Morphological Chart
 Function|Mean 1|Mean 2|Mean3|Mean 4
 -|-|-|-|-
