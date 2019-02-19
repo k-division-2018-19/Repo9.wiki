@@ -14,6 +14,8 @@ Functions
 
 ## Functional Tree
 
+![](https://user-images.githubusercontent.com/47050009/53026587-34a67980-3489-11e9-8ad5-df2e4b4f8c3e.png)
+
 
 ## Glass box representation
 
