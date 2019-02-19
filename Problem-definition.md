@@ -83,14 +83,11 @@ Design a castle building robot which builds legoblocksin a definite manner such 
 
 *Functions*
 
-1.Mode of operation of the machine should be automatic.
+1.Mode of operation of the machine should be semi-automatic.
 
-2.It should place the block one after the other.
+2.Controlling of the robot should be done manually.
 
-3.Detect the type of object used to build a castle 
-
-4.Must signal after completion of the task of building castle.
-
+3.It should place the block one after the other
 
 *Problem definition 1.3*
 
