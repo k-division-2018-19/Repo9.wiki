@@ -2,23 +2,23 @@
 A student team is wiilling to build a sbuilding robot for an upcoming project competition for an upcoming project competition.The bulding blocks could be paper,lego blocks or cups.
 
 
-Questions|Category
+Questions                                                 |Category
 -|-
-1.How will the castle building robot helpful?|objective
+1.How will the castle building robot helpful?             |objective
 
-2.What others features to be installed?|Function
+2.What others features to be installed?                   |Function
 
-3.How many blocks should be placed within 1 minute?|Constraint
+3.How many blocks should be placed within 1 minute?       |Constraint
 
 4.What can be the size of the object that could be placed?|Constraint
 
-5.What should be the mode of opeartion of the machine?|Function
+5.What should be the mode of opeartion of the machine?    |Function
 
-6.What should be the weight of the machine?|Constraint
+6.What should be the weight of the machine?               |Constraint
 
-7.What should be the size of the machine?|Constraint
+7.What should be the size of the machine?                 |Constraint
 
-8.Where you want to use the machine?|Objective
+8.Where you want to use the machine?                      |Objective
 
 9.What kind of objects should be used to build the castle?|Objective
 
