@@ -30,14 +30,6 @@ Movement|Conveyor belt|Hexa walking system|wheels
 Indication of task completed|Beep sound||LED display
 
 Concepts
-Design-1;
-![](https://user-images.githubusercontent.com/47115842/52993420-1d8c6b00-343a-11e9-9fe8-b01661d2adba.jpg)
-Design-2;
-![](https://user-images.githubusercontent.com/47115842/52993413-19604d80-343a-11e9-941a-44cb6f4279f2.jpg)
-Design-3;
-![](https://user-images.githubusercontent.com/47137788/52999191-25a0d680-344b-11e9-8521-765512f2309b.jpg)
-Design-4;
-![](https://user-images.githubusercontent.com/47137788/52999220-37827980-344b-11e9-83ce-f61e37c5db19.jpg)
 
 
 
