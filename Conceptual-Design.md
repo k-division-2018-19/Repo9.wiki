@@ -20,3 +20,10 @@ Grasp the block|Robotic arm|Suction mechanism|Shifter mechanism|Joystick mechani
 Place the block|Programmed mechanism|Lever mechanism|Lifting Mechanism
 Indication of task completed|Beep sound|Analog display|LED display
 
+Concepts
+Design-1;
+![](https://user-images.githubusercontent.com/47115842/52993420-1d8c6b00-343a-11e9-9fe8-b01661d2adba.jpg)
+Design-2;
+
+
+
