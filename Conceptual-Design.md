@@ -24,10 +24,10 @@ Functions
 ## Morphological Chart
 Function|Mean 1|Mean 2|Mean3|Mean 4
 -|-|-|-|-
-Analyze the block |IR sensors|Proximity sensors|Photoelectric sensors|Ultrasonic sensors
-Grasp the block|Robotic arm|Suction mechanism|Shifter mechanism|Joystick mechanism
-Place the block|Programmed mechanism|Lever mechanism|Lifting Mechanism
-Indication of task completed|Beep sound|Analog display|LED display
+Controlling mode|Bluetooth(app)|IR sensor|Remote controller|Joystick
+Grasp the block|Robotic arm|Suction mechanism|Shifter mechanism|Lifting mechanism
+Movement|Conveyor belt|Hexa walking system|wheels
+Indication of task completed|Beep sound||LED display
 
 Concepts
 Design-1;
