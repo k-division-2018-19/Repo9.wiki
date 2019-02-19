@@ -2,26 +2,25 @@
 A student team is wiilling to build a sbuilding robot for an upcoming project competition for an upcoming project competition.The bulding blocks could be paper,lego blocks or cups.
 
 
-Questions                                                 |Clients requirements                                 |Category
--|-|-
-1.How will the castle building robot helpful?             |It will be helpful in reducing man power             |objective
+Questions|Category
+-|-
+1.How will the castle building robot helpful?|objective
 
-2.What others features to be installed?                   |The machine should signal after the completion of task|Function
+2.What others features to be installed?|Function
 
-3.How many blocks should be placed within 1 minute?       |2-3 blocks                                          
-|Constraint
+3.How many blocks should be placed within 1 minute?|Constraint
 
-4.What can be the size of the object that could be placed?|object size should be 2cm*2cm*2cm in dimension      |Constraint
+4.What can be the size of the object that could be placed?|Constraint
 
-5.What should be the mode of opeartion of the machine?    |Automated machine is required                       |Function
+5.What should be the mode of opeartion of the machine?|Function
 
-6.What should be the weight of the machine?               |Weight of the machine should not exceed 3kg.        |Constraint
+6.What should be the weight of the machine?|Constraint
 
-7.What should be the size of the machine?                 |Size of the machine should be 10cm*10cm*30cm in dimension.|Constarint
+7.What should be the size of the machine?|Constraint
 
-8.Where you want to use the machine?                      |In small scale industrial applications             |Objective
+8.Where you want to use the machine?|Objective
 
-9.What kind of objects should be used to build the castle?|Lego blocks,papers or cups                         |Objective
+9.What kind of objects should be used to build the castle?|Objective
 
 Observation from lit.survey|Requirements
 -|-
