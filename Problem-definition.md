@@ -33,13 +33,15 @@ Observation from lit.survey|Requirements
 
 *Objectives*
 
-1.Build the castle in uniform manner.
+1..
 
-2.Outer design of the machine should be properly done.
+2..
 
 3.The machine should be portable.
 
-4.Machine should be stable.
+4.Machine should be stable and rugged.
+
+5.Safe to handle.
 
 *Pair wise comparison chart(PCC)
 
