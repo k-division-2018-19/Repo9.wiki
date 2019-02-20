@@ -5,21 +5,13 @@ A student team is wiilling to build a sbuilding robot for an upcoming project co
 Questions                                                 |Category
 -|-
 1.How will the castle building robot helpful?             |objective
-
 2.What others features to be installed?                   |Function
-
 3.How many blocks should be placed within 1 minute?       |Constraint
-
 4.What can be the size of the object that could be placed?|Constraint
-
 5.What should be the mode of opeartion of the machine?    |Function
-
 6.What should be the weight of the machine?               |Constraint
-
 7.What should be the size of the machine?                 |Constraint
-
 8.Where you want to use the machine?                      |Objective
-
 9.What kind of objects should be used to build the castle?|Objective
 
 Observation from lit.survey|Requirements
@@ -33,13 +25,13 @@ Observation from lit.survey|Requirements
 
 *Objectives*
 
-1..
+1.Machine should build a castle in systematic way.
 
-2..
+2.Machine should work in smooth and rugged conditions.
 
 3.The machine should be portable.
 
-4.Machine should be stable and rugged.
+4.Machine should be stable.
 
 5.Safe to handle.
 
@@ -93,7 +85,7 @@ Design a castle building robot which builds legoblocksin a definite manner such 
 
 *Problem definition 1.3*
 
-Design a castle building robot which builds legoblocks in a definite manner such that the machine is portable,compact and stable.Weight of the machine should not exceed 3 kg and size of the machine should be 10cmX10cmX30cm in dimension and cost of the machine should not exceed Rs.4000 and the machine should place 2-3 blocks in 1 minute and the size of the block used for building castle should be maintained in 2cmX2cmX2cm dimension.The mode of operation of the machine should be semi-automatic and the machine should place the objects one above the other.
+Design a castle building robot which builds lego-blocks in a definite manner such that the machine is portable,compact and stable.Weight of the machine should not exceed 3 kg and size of the machine should be 30cmX30cmX30cm in dimension and cost of the machine should not exceed Rs.4000 and the machine should place 2-3 blocks in 1 minute and the size of the block used for building castle should be maintained in 2cmX2cmX2cm dimension.The mode of operation of the machine should be semi-automatic and the machine should place the objects one above the other.
 
  
 
