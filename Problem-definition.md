@@ -25,11 +25,11 @@ Observation from lit.survey|Requirements
 
 *Objectives*
 
-1.Machine should build a castle in systematic way.
+1.The machine should be portable.
 
 2.Machine should work in smooth and rugged conditions.
 
-3.The machine should be portable.
+3.The machine should build castle in systematic way.
 
 4.Machine should be stable.
 
@@ -39,12 +39,14 @@ Observation from lit.survey|Requirements
 
 
                                      
-Objectives     |Uniform manner |Design  |Portable |Stable
--|-|-|-|-   
-Uniform  manner|--             |1       |1        |0
-Design         |0              |--      |0        |0
-Portable       |0              |0       |--       |1
-Stable         |0              |1       |0        |--
+Objectives|Portability|Work in smooth and rugged conditions|Build the castle in systematic way|Stability|Safety
+-|-|-|-|-|-   
+Portability|--|1|0|0|0
+Work in smooth and rugged conditions|0|--|0|1|0
+Build the castle in systematic way|1|1|--|0|1
+Stability|1|0|1|--|0
+Safety|1|1|0|1|--
+
  
 *Ranking the objectives*
 
