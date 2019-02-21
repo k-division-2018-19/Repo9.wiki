@@ -26,7 +26,7 @@ Function|Mean 1|Mean 2|Mean3|Mean 4
 -|-|-|-|-
 Controlling mode|Bluetooth(app)|IR sensor|Remote controller|Joystick
 Grasp the block|Robotic arm|Suction mechanism|Shifter mechanism|Lifting mechanism
-Movement|Conveyor belt|Hexa walking system|wheels
+Movement|Conveyor belt|Tetra-pod walking system|wheels
 Power Source|Battery|Electricity
 
 
