@@ -62,7 +62,7 @@ Sl.no.|Sub system name|
 # INTERACTION DETAILS BETWEEN SUBSYSTEMS
  | | Subsystem1 | |
 -|-|-|
- |Subsystem 2 | subsystem 3|
+| |Subsystem 2 | subsystem 3|
 Energy Interaction| Yes | No|
 Data interaction|-|Yes|
 Material Interaction|-|Yes|
