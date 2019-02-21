@@ -80,5 +80,15 @@ Material Interaction|NO|No|
 Spatial Interaction|Yes|Yes|
 
 
+| | Subsystem 3| |
+-|-|-|
+| |Subsystem 1| subsystem 2|
+Energy Interaction| YES | Yes|
+Data interaction|NO|No|
+Material Interaction|NO|No|
+Spatial Interaction|Yes|Yes|
+
+
+
 
 
