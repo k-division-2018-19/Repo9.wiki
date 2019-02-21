@@ -60,10 +60,9 @@ Sl.no.|Sub system name|
 3|Assembly Division|
 
 # INTERACTION DETAILS BETWEEN SUBSYSTEMS
--|-|-|
  | | Subsystem1 | |
+-|-|-|
  |Subsystem 2 | subsystem 3|
-
 Energy Interaction| Yes | No|
 Data interaction|-|Yes|
 Material Interaction|-|Yes|
