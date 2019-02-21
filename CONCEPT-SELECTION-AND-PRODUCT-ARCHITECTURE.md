@@ -74,19 +74,19 @@ Justification-Subsystems with picking division,movement and assembly division in
 | | Subsystem2 | |
 -|-|-|
 | |Subsystem 1| subsystem 3|
-Energy Interaction| YES | Yes|
-Data interaction|NO|No|
-Material Interaction|NO|No|
-Spatial Interaction|Yes|Yes|
+Energy Interaction| YES | YES|
+Data interaction|NO|NO|
+Material Interaction|NO|NO|
+Spatial Interaction|YES|YES|
 
 
 | | Subsystem 3| |
 -|-|-|
 | |Subsystem 1| subsystem 2|
-Energy Interaction| YES | Yes|
-Data interaction|NO|No|
-Material Interaction|NO|No|
-Spatial Interaction|Yes|Yes|
+Energy Interaction| YES | YES|
+Data interaction|NO|NO|
+Material Interaction|NO|NO|
+Spatial Interaction|YES|YES|
 
 
 
