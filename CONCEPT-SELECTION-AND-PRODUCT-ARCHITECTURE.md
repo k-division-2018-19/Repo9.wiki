@@ -64,8 +64,8 @@ Sl.no.|Sub system name|
 -|-|-|
 | |Subsystem 2 | subsystem 3|
 Energy Interaction| Yes | No|
-Data interaction|-|Yes|
-Material Interaction|-|Yes|
+Data interaction|NO|Yes|
+Material Interaction|NO|Yes|
 Spatial Interaction|Yes|No|
 
 
