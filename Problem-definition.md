@@ -1,5 +1,5 @@
 # Need statement
-A student team is wiilling to build a sbuilding robot for an upcoming project competition for an upcoming project competition.The bulding blocks could be paper,lego blocks or cups.
+A student team is willing to build a castle building robot for an upcoming project competition.The building blocks could be paper cups,lego-blocks etc.
 
 
 Questions                                                 |Category
@@ -86,5 +86,8 @@ Design a castle building robot which builds legoblocksin a definite manner such 
 *Problem definition 1.3*
 
 Design a castle building robot which builds lego-blocks in a definite manner such that the machine is portable,compact and stable.The Weight of the machine should not exceed 3 kg and size of the machine should be less than 35cmX35cmX35cm in dimension and cost of the machine should not exceed Rs.4000 and the machine should place 2-3 blocks in 1 minute and the size of the block used for building castle should be of less 4cmX4cmX4cm dimension.The mode of operation of the machine should be semi-automatic and the machine should place the objects one above the other.
+
+
+
  
 
