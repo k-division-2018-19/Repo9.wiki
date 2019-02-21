@@ -1,5 +1,5 @@
 # Problem definition
-Design a castle building robot which builds legoblocks in a definite manner such that the machine is portable,compact and stable.Weight of the machine should not exceed 3 kg and size of the machine should be less than 35cmX35cmX35cm in dimension and cost of the machine should not exceed Rs.4000 and the machine should place 2-3 blocks in 1 minute and the size of the block used for building castle should be maintained in 2cmX2cmX2cm dimension.The mode of operation of the machine should be semi-automatic and the machine should place the objects one above the other.
+Design a castle building robot which builds legoblocks in a definite manner such that the machine is portable,compact and stable.Weight of the machine should not exceed 3 kg and size of the machine should be less than 35cmX35cmX35cm in dimension and cost of the machine should not exceed Rs.4000 and the machine should place 2-3 blocks in 1 minute and the size of the block used for building castle should be of less 4cmX4cmX4cm dimension.The mode of operation of the machine should be semi-automatic and the machine should place the objects one above the other.
 
 ## Black Box Representation
 
