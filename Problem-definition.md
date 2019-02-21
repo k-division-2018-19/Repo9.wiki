@@ -8,7 +8,7 @@ Questions                                                 |Category
 2.What others features to be installed?                   |Function
 3.How many blocks should be placed within 1 minute?       |Constraint
 4.What can be the size of the object that could be placed?|Constraint
-5.What should be the mode of opeartion of the machine?    |Function
+5.What should be the mode of operation of the machine?    |Function
 6.What should be the weight of the machine?               |Constraint
 7.What should be the size of the machine?                 |Constraint
 8.Where you want to use the machine?                      |Objective
@@ -39,24 +39,26 @@ Observation from lit.survey|Requirements
 
 
                                      
-Objectives|Portability|Work in smooth and rugged conditions|Build the castle in systematic way|Stability|Safety
--|-|-|-|-|-   
-Portability|--|1|0|0|0
-Work in smooth and rugged conditions|0|--|0|1|0
-Build the castle in systematic way|1|1|--|0|1
-Stability|1|0|1|--|0
-Safety|1|1|0|1|--
+Objectives|Portability|Work in smooth and rugged conditions|Build the castle in systematic way|Stability|Safety|Total Score
+-|-|-|-|-|-|-   
+Portability|--|1|0|0|0|1
+Work in smooth and rugged conditions|0|--|0|1|0|1
+Build the castle in systematic way|1|1|--|0|1|3
+Stability|1|0|1|--|0|2
+Safety|1|1|0|1|--|3
 
  
 *Ranking the objectives*
 
-1.Uniform manner
+1.Build the castle in systematic way
 
-2.Stable
+2.Safety
 
-3.Portable
+3.Stability
 
-4.Design
+4.Work in smooth and rugged conditions
+
+5.Portability
 
 *Problem Definition 1.1*
 Design a castle building robot which builds lego-blocks in a uniform manner such that the machine is portable and stable.
@@ -83,7 +85,7 @@ Design a castle building robot which builds lego-blocks in a definite manner suc
 
 2.Controlling of the robot should be done manually.
 
-3.It should place the block one after the other
+3.It should place the block one after the other in correct order.
 
 *Problem definition 1.3*
 
