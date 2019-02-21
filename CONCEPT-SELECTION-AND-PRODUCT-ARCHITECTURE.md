@@ -1,4 +1,4 @@
-# Weightage Assigned To Prioritized Objectives.
+# Weightage Assigned To Prioritized Objectives
 Objectives|Weightage
 -|-
 Portability| 5
@@ -12,12 +12,12 @@ Objectives|Weightage|Design 1|Design 2|Design 3|Design 4
 -|-|-|-|-|-
 Portability| 5|-|DATUM|-|-
 Work in smooth and rugged conditions| 7|++|DATUM|+|+
-Build castle in systematic manner| 5|+|DATUM|+|+
+Build castle in systematic manner| 5|+|DATUM|+|-
 Stability| 6|+|DATUM|+|+
 Safety| 9|+|DATUM|+|-
-+Score||34|0|27|18
--Score||5|0|5|14
-TOTAL|32|29|0|22|4
+Positive Score(+)||34|0|27|13
+Negative Score(-)||5|0|5|19
+TOTAL|32|29|0|22|-6
 # JUSTIFICATIONS
 DESIGN 1;
 
@@ -31,7 +31,23 @@ Safety|9|It is safer to use as it is controlled by wireless devices|
 
 DESIGN 2; **DATUM**
 
+DESIGN 3;
 
+Objective|Score Given|Justification|
+-|-|-
+Portability|-5|This is slightly portable as compared freely moving termites|
+Works in smooth and rugged conditions|7|This is pretty tough machine and can work in smooth and rugged conditions|
+Build castle in systematic manner|5|This can build castle as input given to it in correct order|
+Stability|6|It is a still machine, therefore it is pretty stable|
+Safety|9|This is a safer machine to use as it is stable and can be controlled remotely|
 
+DESIGN 4;
 
+Objective|Score Given|Justification|
+-|-|-
+Portability|-5|As compared to datum, this  machine is not so portable since termite-robots are free moving body|
+Works in smooth and rugged conditions|7|This machine has pretty good foundation which leads to work in both conditions properly|
+Build castle in systematic manner|-5|This cannot build castle in systematic manner because placing the block in correct way is tough(because blocks are held to pipe because of suction)|
+Stability|6|It has a firm stability as it has complete uniformity in its base|
+Safety|-9|Since this is based on suction mechanism, there is always a danger of other materials getting sucked into pipe while grabbing the block|
 
