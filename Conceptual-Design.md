@@ -30,7 +30,9 @@ Movement|Conveyor belt|Tetra-pod walking system|wheels
 Power Source|Battery|Electricity
 
 
-Concepts
+Concepts;
+
+Design1;
 
 
 
