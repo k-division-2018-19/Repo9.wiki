@@ -51,6 +51,8 @@ Build castle in systematic manner|-5|This cannot build castle in systematic mann
 Stability|6|It has a firm stability as it has complete uniformity in its base|
 Safety|-9|Since this is based on suction mechanism, there is always a danger of other materials getting sucked into pipe while grabbing the block|
 
+The Best Selected Design is Design1;
+
 
 # IDENTIFIED SUBSYSTEM
 Sl.no.|Sub system name|
