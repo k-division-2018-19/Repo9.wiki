@@ -52,6 +52,7 @@ Stability|6|It has a firm stability as it has complete uniformity in its base|
 Safety|-9|Since this is based on suction mechanism, there is always a danger of other materials getting sucked into pipe while grabbing the block|
 
 The Best Selected Design is Design1;
+![](https://user-images.githubusercontent.com/47115842/53224021-4199b780-3699-11e9-87c1-a13b93fcdf63.jpg)
 
 
 # IDENTIFIED SUBSYSTEM
