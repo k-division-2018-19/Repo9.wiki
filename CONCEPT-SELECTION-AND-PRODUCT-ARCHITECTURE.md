@@ -91,6 +91,8 @@ Data interaction|NO|NO|
 Material Interaction|NO|NO|
 Spatial Interaction|YES|YES|
 
+Explanation-The electrical energy passes through all the 3 divisions.And since the subsystems are connected either by linkages or joints,all subsystems are spatially interconnected.And since assembly division is independent of other 2 subsystems therefore there is no data and material interaction.
+
 
 
 
