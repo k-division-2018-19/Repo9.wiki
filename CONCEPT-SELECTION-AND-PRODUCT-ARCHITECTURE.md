@@ -56,6 +56,7 @@ The Best Selected Design is Design1;
 
 # Functional Tree Clustering to form SubSystems
 # Functional Tree v/s Component Hierarchy
+![](https://user-images.githubusercontent.com/47137788/53228224-88da7500-36a6-11e9-9b12-5d449a37509b.png)
 
 
 # IDENTIFIED SUBSYSTEM
