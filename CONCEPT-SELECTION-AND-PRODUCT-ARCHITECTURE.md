@@ -68,7 +68,7 @@ Data interaction|NO|YES|
 Material Interaction|NO|YES|
 Spatial Interaction|No|Yes|
 
-Justification-Subsystems with picking division,movement and assembly division involves energy interaction that is electrical energy which is used to switch on the device and mechanical energy is used to move and assemble the blocks.Picking division with assembly division involves data interaction,that is the data of the number of rows and coloumns must be provided.Picking division with assembly division involves material interaction so as to build the castle using materials that is blocks. Picking division with assembly division involves spatial interaction since the blocks must be assembled in with right spacing to build and balance the castle.
+Explanation-Subsystems with picking division,movement and assembly division involves energy interaction that is electrical energy which is used to switch on the device and mechanical energy is used to move and assemble the blocks.Picking division with assembly division involves data interaction.Picking division with assembly division involves material interaction so as to build the castle using materials that is blocks. Picking division with assembly division involves spatial interaction as they are connected by linkage,joints etc.
 
 
 | | Subsystem2 | |
@@ -78,6 +78,9 @@ Energy Interaction| YES | YES|
 Data interaction|NO|NO|
 Material Interaction|NO|NO|
 Spatial Interaction|YES|YES|
+
+Explanation-Movement division is spatially connected with assembly division and picking division.And the electrical energy passes through all the 3 divisions.Since the movement division is independent of other 2 divisions there is no data and material interaction. 
+ 
 
 
 | | Subsystem 3| |
