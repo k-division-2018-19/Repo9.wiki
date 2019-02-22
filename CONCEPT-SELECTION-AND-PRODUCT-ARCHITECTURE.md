@@ -54,7 +54,8 @@ Safety|-9|Since this is based on suction mechanism, there is always a danger of 
 The Best Selected Design is Design1;
 ![](https://user-images.githubusercontent.com/47115842/53224021-4199b780-3699-11e9-87c1-a13b93fcdf63.jpg)
 
-# Functional Tree v/s Component Heirarchy
+# Functional Tree Clustering to form SubSystems
+# Functional Tree v/s Component Hierarchy
 
 
 # IDENTIFIED SUBSYSTEM
