@@ -54,6 +54,8 @@ Safety|-9|Since this is based on suction mechanism, there is always a danger of 
 The Best Selected Design is Design1;
 ![](https://user-images.githubusercontent.com/47115842/53224021-4199b780-3699-11e9-87c1-a13b93fcdf63.jpg)
 
+# Functional Tree v/s Component Heirarchy
+
 
 # IDENTIFIED SUBSYSTEM
 Sl.no.|Sub system name|
@@ -96,7 +98,7 @@ Spatial Interaction|YES|YES|
 
 Explanation-The electrical energy passes through all the 3 divisions.And since the subsystems are connected either by linkages or joints,all subsystems are spatially interconnected.And since assembly division is independent of other 2 subsystems therefore there is no data and material interaction.
 
-# Functional Tree v/s Component Heirarchy
+
 
 
 
