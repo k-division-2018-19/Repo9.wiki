@@ -6,4 +6,5 @@
 ## FLOWCHART
 ![Screenshot (11)](https://user-images.githubusercontent.com/47137788/56787032-c67b8b80-6818-11e9-89de-c9f3ca06ebce.png)
 
-circuit diagram
+circuit diagram![Screenshot (9)](https://user-images.githubusercontent.com/47137788/56787341-d8116300-6819-11e9-8e4f-255ac5b5b4f8.png)
+
