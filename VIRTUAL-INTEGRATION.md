@@ -1,0 +1,1 @@
+**Image assembly of entire system**
