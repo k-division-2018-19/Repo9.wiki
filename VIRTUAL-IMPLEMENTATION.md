@@ -9,6 +9,6 @@
 ## CIRCUIT DIAGRAM
 ![Screenshot (9)](https://user-images.githubusercontent.com/47137788/56787341-d8116300-6819-11e9-8e4f-255ac5b5b4f8.png)
 
-## BILL OF MATERIALS[PARTS NAME BOM.docx](https://github.com/k-division-2018-19/Repo9/files/3120004/PARTS.NAME.BOM.docx)
+## BILL OF MATERIALS
 
 
