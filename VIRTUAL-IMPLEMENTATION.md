@@ -29,6 +29,9 @@
 ## IMAGE OF 3D MODELLING
 ![Screenshot (20)](https://user-images.githubusercontent.com/47115842/57320966-d13df680-711d-11e9-997a-957c32750970.png)
 
+![Screenshot (18)](https://user-images.githubusercontent.com/47115842/57320960-cc794280-711d-11e9-9c58-d292844cc85e.png)
+
+
 
 
 ## FLOWCHART
