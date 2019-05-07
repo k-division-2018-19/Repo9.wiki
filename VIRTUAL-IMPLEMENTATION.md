@@ -4,6 +4,8 @@
 
 
 ## FLOWCHART
+![Screenshot (13)](https://user-images.githubusercontent.com/47137788/57313835-05112000-710e-11e9-8aec-e0c607b58612.png)
+
 
 ## CIRCUIT DIAGRAM
 ![Screenshot (12)](https://user-images.githubusercontent.com/47137788/57299364-f9affb80-70f1-11e9-91b4-ea21f65107c7.png)
