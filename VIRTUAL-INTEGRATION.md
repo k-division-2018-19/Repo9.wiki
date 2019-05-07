@@ -1,1 +1,1 @@
-**Image assembly of entire system**
+# Circuit Diagram
