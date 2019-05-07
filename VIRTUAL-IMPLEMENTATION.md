@@ -24,3 +24,9 @@
 ![](https://user-images.githubusercontent.com/47050009/57300960-7bedef00-70f5-11e9-9922-18aafc6453ae.png)
 
 
+## BILL OF MATERIALS
+
+![Screenshot (14)](https://user-images.githubusercontent.com/47137788/57314695-cbd9af80-710f-11e9-8631-bd9c6b11d815.png)
+
+
+
