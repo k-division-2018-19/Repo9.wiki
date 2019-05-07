@@ -15,6 +15,7 @@
 
 ## FLOWCHART
 
+![](https://user-images.githubusercontent.com/47050009/57300964-7e504900-70f5-11e9-886d-b580fff34d9c.png)
 
 ## CIRCUIT DIAGRAM
 
