@@ -11,6 +11,7 @@
 ![Screenshot (12)](https://user-images.githubusercontent.com/47137788/57299364-f9affb80-70f1-11e9-91b4-ea21f65107c7.png)
 
 ## BILL OF MATERIALS
+![BOM1](https://user-images.githubusercontent.com/47115842/57317918-d21f5a00-7116-11e9-9bf0-5d4aca0ff798.png)
 
 
 
@@ -27,6 +28,7 @@
 
 
 ## BILL OF MATERIALS
+![BOM2](https://user-images.githubusercontent.com/47115842/57317929-d64b7780-7116-11e9-9392-60208b625d64.png)
 
 
 
