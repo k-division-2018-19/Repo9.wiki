@@ -27,6 +27,8 @@
 
 # SUBSYSTEM 2:PICKING AND ASSEMBLY DIVISION
 ## IMAGE OF 3D MODELLING
+![Screenshot (20)](https://user-images.githubusercontent.com/47115842/57320966-d13df680-711d-11e9-997a-957c32750970.png)
+
 
 
 ## FLOWCHART
