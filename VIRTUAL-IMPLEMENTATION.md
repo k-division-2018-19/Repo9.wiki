@@ -2,6 +2,9 @@
 ## IMAGE OF 3D MODELLING
 ![Screenshot (20)1](https://user-images.githubusercontent.com/47115842/57320804-62f93400-711d-11e9-85e6-7937025cd925.png)
 
+![Screenshot (21)1](https://user-images.githubusercontent.com/47115842/57320809-68567e80-711d-11e9-80f9-c2d885cfe5d9.png)
+
+
 
 
 
