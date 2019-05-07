@@ -11,6 +11,8 @@
 ![Screenshot (12)](https://user-images.githubusercontent.com/47137788/57299364-f9affb80-70f1-11e9-91b4-ea21f65107c7.png)
 
 ## BILL OF MATERIALS
+![Screenshot (15)](https://user-images.githubusercontent.com/47137788/57315201-be70f500-7110-11e9-8bcb-bac6961d058f.png)
+
 
 # SUBSYSTEM 2:MOVEMENT DIVISION
 ## IMAGE OF 3D MODELLING
