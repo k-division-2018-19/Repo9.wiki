@@ -1,5 +1,9 @@
 # SUBSYSTEM 1:MOVEMENT DIVISION
 ## IMAGE OF 3D MODELLING
+![Screenshot (20)1](https://user-images.githubusercontent.com/47115842/57320804-62f93400-711d-11e9-85e6-7937025cd925.png)
+
+
+
 
 ## FLOWCHART
 
