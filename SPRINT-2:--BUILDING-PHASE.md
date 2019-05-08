@@ -111,3 +111,5 @@ void gripexpnd()
 
 ****
 Built sub system photo: -
+
+![](https://user-images.githubusercontent.com/47050009/57351679-6f62a880-7180-11e9-9c0e-ee45d21d2c14.jpg)
