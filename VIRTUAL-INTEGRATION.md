@@ -7,6 +7,10 @@
 
 ![Screenshot (21)12](https://user-images.githubusercontent.com/47115842/57322643-9d64d000-7121-11e9-8786-d23fb137a493.png)
 
+## Flowchart
+
+![](https://user-images.githubusercontent.com/47050009/57349483-e8113700-7177-11e9-837b-8f7a01e4089b.png)
+
 ### BILL OF MATERIALS 
 
 
